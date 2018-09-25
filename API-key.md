@@ -1,0 +1,1 @@
+To get a key you need to register an account at [Trafikverket](https://api.trafikinfo.trafikverket.se/)
